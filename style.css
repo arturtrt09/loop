@@ -26,18 +26,72 @@ main{
     background: #212121;
     color: #fff
 }
+
 .dilivery .container{
     text-align: center;
     padding-top: 80px;
     padding-bottom: 69px;
 }
+
 .dilivery h2{
     font-size: 30px;
     margin-bottom: 13px;
 }
+
 .dilivery h2 span{
     font-weight: normal;
 }
+
 .dilivery p{
     font-size: 21px;
+}
+
+/*-----------section man-woman----------*/
+.man-woman .container{
+    display: flex;
+    flex-direction: row;
+}
+
+.man,
+.woman{
+    width: 50%;
+    padding-top: 60px;
+    padding-bottom: 58px;
+}
+
+.man-woman h2{
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+.man-woman span{
+    font-weight: normal;
+}
+
+.man-woman a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #D7B399;
+    width: 80px;
+    height: 30px;
+    margin-top: 40px;
+}
+.man-woman a:hover,
+.man-woman a:focus{
+    background-color: ;
+}
+.man{
+    background: url(img/man.png) no-repeat;
+    background-position-x: right;
+    background-position-y: bottom;
+}
+.woman{
+    padding-left: 35px;
+    background: url(img/woman.png) no-repeat;
+    background-position-x: right;
+    background-position-y: bottom;
+}
+.man-woman{
+    background: linear-gradient(90deg, #F9F6F1 0%, #F9F6F1 50%, #F9E0E0 50%, #F9E0E0 100%);
 }
