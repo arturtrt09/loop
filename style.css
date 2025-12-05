@@ -207,3 +207,41 @@ ul{
     margin-right: 20px;
     margin-bottom: 20px;
  }
+ .slider__item{
+    display: flex;
+    padding-top: 166px;
+    justify-content: space-between;
+    min-height: 564px;
+    background: url(img/shoes.png) no-repeat right center;
+ }
+ .slider__text{
+    font-size: 30px;
+ }
+ .slider__big-text{
+    font-family: "montserratbold", "Arial", sans-serif;
+    font-weight: 55px;
+    text-transform: uppercase;
+ }
+ .button{
+    display: block;
+    width: 240px;
+    padding: 22px 0;
+    text-align: center;
+    background-color: #D7B399;
+    text-transform: uppercase;
+    font-size: 16px;
+    color: #fff;
+ }
+ .slider__item-price{
+    font-family: "montserratbold", "Arial", sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+ }
+ .slider__price--old{
+    font-size: 24px;
+    text-decoration-line: line-through;
+ }
+ .slider__price--new{
+    font-size: 42px;
+    color: #d84033;
+ }
